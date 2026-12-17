@@ -28,28 +28,28 @@ export type ServicePageData = {
 export const servicePages: ServicePageData[] = [
   {
     slug: "ppf",
-    nav: "PPF",
-    title: "PPF & Clear Bra in Bensalem, PA | MST Auto Wraps",
+    nav: "Paint Protection Film",
+    title: "Paint Protection Film & Clear Bra in Bensalem, PA | MST Auto Wraps",
     description:
-      "Clear and color paint protection film (PPF) in Bensalem, PA. Partial PPF from $150, full body from $3,000. Call or text 445-226-0808.",
-    h1: "Paint Protection Film (PPF) in Bensalem, PA",
-    eyebrow: "Clear bra · Color PPF",
+      "Clear and color paint protection film in Bensalem, PA. Partial paint protection film from $150, full body from $3,000. Call or text 445-226-0808.",
+    h1: "Paint Protection Film in Bensalem, PA",
+    eyebrow: "Clear bra · Color Paint Protection Film",
     intro: [
       "Paint protection film is a clear (or colored) urethane film installed over your factory paint. It takes the rock chips, road debris and light scratches so your paint does not.",
     ],
     image: { src: "/images/work/ppf-install", w: 576, h: 490, alt: "Installer squeegeeing clear paint protection film onto a black car's front fender" },
-    offerTitle: "PPF packages and starting prices",
+    offerTitle: "Paint protection film packages and starting prices",
     offers: [
-      { key: "ppfPartial", title: "Partial PPF", text: "High-impact areas only, like the front bumper, rocker panels, door edges or door cups." },
-      { key: "ppfFront", title: "Full Front PPF", text: "Front bumper, full hood, front fenders and mirrors: the areas that take most rock chips." },
-      { key: "ppfFull", title: "Full Body Clear PPF", text: "Every painted panel covered with clear film." },
-      { key: "ppfColor", title: "Color PPF", text: "Change the color of your car and protect the paint at the same time. Gloss, satin or matte." },
+      { key: "ppfPartial", title: "Partial Paint Protection Film", text: "High-impact areas only, like the front bumper, rocker panels, door edges or door cups." },
+      { key: "ppfFront", title: "Full Front Paint Protection Film", text: "Front bumper, full hood, front fenders and mirrors: the areas that take most rock chips." },
+      { key: "ppfFull", title: "Full Body Clear Paint Protection Film", text: "Every painted panel covered with clear film." },
+      { key: "ppfColor", title: "Color Paint Protection Film", text: "Change the color of your car and protect the paint at the same time. Gloss, satin or matte." },
     ],
     sections: [
       {
-        h2: "Clear PPF or color PPF?",
+        h2: "Clear or color paint protection film?",
         body: [
-          "Clear PPF keeps your factory color and adds an invisible protective layer. Color PPF works like a color change wrap, but with the thickness and protection of paint protection film.",
+          "Clear paint protection film keeps your factory color and adds an invisible protective layer. Color paint protection film works like a color change wrap, but with the thickness and protection of paint protection film.",
           "Not sure how much coverage you need? Send us the make and model and how you drive, and we will suggest the right package.",
         ],
       },
@@ -63,10 +63,10 @@ export const servicePages: ServicePageData[] = [
       },
     ],
     faqs: [
-      { q: "How much does PPF cost?", a: "Partial PPF starts at $150, full front PPF at $1,500, full body clear PPF at $3,000 and full color PPF at $3,500. The final price depends on the car and the coverage." },
-      { q: "Is PPF the same as a clear bra?", a: "Yes. \"Clear bra\" is the older name for clear paint protection film on the front of the car." },
+      { q: "How much does paint protection film cost?", a: "Partial paint protection film starts at $150, full front at $1,500, full body clear at $3,000 and full color at $3,500. The final price depends on the car and the coverage." },
+      { q: "Is paint protection film the same as a clear bra?", a: "Yes. \"Clear bra\" is the older name for clear paint protection film on the front of the car." },
     ],
-    schemaName: "Paint Protection Film (PPF) Installation",
+    schemaName: "Paint Protection Film Installation",
   },
   {
     slug: "vinyl-wraps",
@@ -169,10 +169,10 @@ export const cityPages: CityPageData[] = [
   {
     slug: "bensalem-pa",
     nav: "Bensalem & Bucks County",
-    title: "PPF & Car Wraps in Bensalem & Bucks County | MST Auto Wraps",
+    title: "Paint Protection Film & Car Wraps in Bensalem & Bucks County | MST Auto Wraps",
     description:
-      "PPF, vinyl wraps and commercial wraps from our private studio in Bensalem, PA, for drivers across Bucks County. Call or text 445-226-0808.",
-    h1: "PPF & Car Wraps in Bensalem and Bucks County",
+      "Paint protection film, vinyl wraps and commercial wraps from our private studio in Bensalem, PA, for drivers across Bucks County. Call or text 445-226-0808.",
+    h1: "Paint Protection Film & Car Wraps in Bensalem and Bucks County",
     eyebrow: "Bensalem, PA 19020",
     intro: [
       "MST Auto Wraps is based in Bensalem. Our private studio is here, so Bucks County cars are wrapped indoors.",
@@ -191,10 +191,10 @@ export const cityPages: CityPageData[] = [
   {
     slug: "main-line",
     nav: "Main Line & King of Prussia",
-    title: "PPF & Car Wraps on the Main Line, PA | MST Auto Wraps",
+    title: "Paint Protection Film & Car Wraps on the Main Line, PA | MST Auto Wraps",
     description:
-      "PPF and vinyl wraps for King of Prussia, Bryn Mawr, Villanova, Wayne and Gladwyne drivers. Partial PPF from $150. Call or text 445-226-0808.",
-    h1: "PPF & Car Wraps on the Main Line",
+      "Paint protection film and vinyl wraps for King of Prussia, Bryn Mawr, Villanova, Wayne and Gladwyne drivers. Partial paint protection film from $150. Call or text 445-226-0808.",
+    h1: "Paint Protection Film & Car Wraps on the Main Line",
     eyebrow: "King of Prussia · Bryn Mawr · Wayne",
     intro: [
       "We protect and wrap cars across the Main Line and Montgomery County, from King of Prussia to Gladwyne.",
@@ -213,10 +213,10 @@ export const cityPages: CityPageData[] = [
   {
     slug: "philadelphia",
     nav: "Philadelphia",
-    title: "PPF & Car Wraps in Philadelphia, PA | MST Auto Wraps",
+    title: "Paint Protection Film & Car Wraps in Philadelphia, PA | MST Auto Wraps",
     description:
-      "Clear & color PPF, vinyl car wraps and commercial wraps for Philadelphia drivers. Studio in nearby Bensalem. Call 445-226-0808.",
-    h1: "PPF & Car Wraps in Philadelphia",
+      "Clear & color paint protection film, vinyl car wraps and commercial wraps for Philadelphia drivers. Studio in nearby Bensalem. Call 445-226-0808.",
+    h1: "Paint Protection Film & Car Wraps in Philadelphia",
     eyebrow: "Philadelphia, PA",
     intro: [
       "Our studio in Bensalem is right next to Northeast Philadelphia, so city drivers can easily drop their car off.",

@@ -29,7 +29,7 @@ export function StructuredData() {
     "@id": businessId,
     name: site.name,
     description:
-      "Clear and color paint protection film (PPF), vinyl car wraps, chrome delete, roof and accent wraps, and commercial vehicle wraps. Private studio in Bensalem, PA.",
+      "Clear and color paint protection film, vinyl car wraps, chrome delete, roof and accent wraps, and commercial vehicle wraps. Private studio in Bensalem, PA.",
     url: `${site.url}/`,
     telephone: "+1-445-226-0808",
     ...(site.email && { email: site.email }),
@@ -68,12 +68,12 @@ export function StructuredData() {
     knowsLanguage: ["en", "ru"],
     hasOfferCatalog: {
       "@type": "OfferCatalog",
-      name: "PPF, Vinyl Wraps & Commercial Wraps",
+      name: "Paint Protection Film, Vinyl Wraps & Commercial Wraps",
       itemListElement: [
-        offer("Partial PPF", "ppfPartial", "/ppf/"),
-        offer("Full Front PPF", "ppfFront", "/ppf/"),
-        offer("Full Body Clear PPF", "ppfFull", "/ppf/"),
-        offer("Color PPF", "ppfColor", "/ppf/"),
+        offer("Partial Paint Protection Film", "ppfPartial", "/ppf/"),
+        offer("Full Front Paint Protection Film", "ppfFront", "/ppf/"),
+        offer("Full Body Clear Paint Protection Film", "ppfFull", "/ppf/"),
+        offer("Color Paint Protection Film", "ppfColor", "/ppf/"),
         offer("Full Color Change Vinyl Wrap", "colorChange", "/vinyl-wraps/"),
         offer("Chrome Delete", "chromeDelete", "/vinyl-wraps/"),
         offer("Roof Wrap", "roofWrap", "/vinyl-wraps/"),
