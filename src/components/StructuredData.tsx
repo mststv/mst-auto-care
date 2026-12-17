@@ -31,7 +31,7 @@ export function StructuredData() {
     description:
       "Clear and color paint protection film (PPF), vinyl car wraps, chrome delete, roof and accent wraps, and commercial vehicle wraps. Private studio in Bensalem, PA.",
     url: `${site.url}/`,
-    telephone: "+1-215-833-1552",
+    telephone: "+1-445-226-0808",
     ...(site.email && { email: site.email }),
     image: `${site.url}/og.png`,
     logo: `${site.url}/icon.png`,
