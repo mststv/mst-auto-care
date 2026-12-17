@@ -16,7 +16,7 @@ export default function TermsPage() {
       </p>
       <h2>Services and prices</h2>
       <p>
-        We install vinyl wraps, paint protection film (PPF) and commercial vehicle wraps. Prices shown on this website or
+        We install vinyl wraps, paint protection film and commercial vehicle wraps. Prices shown on this website or
         given in chat are starting prices. Your final price is confirmed only after we see your vehicle and agree on the
         scope of work.
       </p>

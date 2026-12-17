@@ -5,10 +5,10 @@ import "@/app/globals.css";
 
 export const baseMetadata: Metadata = {
   metadataBase: new URL(site.url),
-  title: { default: "PPF & Car Wraps in Bensalem, PA | MST Auto Wraps", template: "%s | MST Auto Wraps" },
+  title: { default: "Paint Protection Film & Car Wraps in Bensalem, PA | MST Auto Wraps", template: "%s | MST Auto Wraps" },
   applicationName: site.name,
   openGraph: {
-    images: [{ url: "/og.png", width: 1200, height: 630, alt: "MST Auto Wraps: vinyl wraps and PPF in Bensalem, PA" }],
+    images: [{ url: "/og.png", width: 1200, height: 630, alt: "MST Auto Wraps: vinyl wraps and paint protection film in Bensalem, PA" }],
     type: "website",
     siteName: site.name,
     locale: "en_US",

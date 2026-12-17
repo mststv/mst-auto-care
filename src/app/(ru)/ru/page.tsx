@@ -1,8 +1,8 @@
 import type { Metadata } from "next";
 import { HomePage } from "@/components/HomePage";
 
-const title = "PPF и оклейка авто в Bensalem, PA | MST Auto Wraps";
-const description = "Прозрачный и цветной PPF, оклейка винилом, реклама на авто в Bensalem, PA. Выезд по Bucks County, Филадельфии и Main Line. Говорим по-русски.";
+const title = "Защитная плёнка и оклейка авто в Bensalem, PA | MST Auto Wraps";
+const description = "Прозрачная и цветная защитная плёнка, оклейка винилом, реклама на авто в Bensalem, PA. Выезд по Bucks County, Филадельфии и Main Line. Говорим по-русски.";
 
 export const metadata: Metadata = {
   title: { absolute: title },
