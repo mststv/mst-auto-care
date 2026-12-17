@@ -40,7 +40,7 @@ so the site and structured data show only Bensalem, PA 19020.
 
 The form works on GitHub Pages without a server:
 
-- **Default:** pressing "Send" opens the visitor's messaging app with a text to +1 215-833-1552,
+- **Default:** pressing "Send" opens the visitor's messaging app with a text to +1 445-226-0808,
   already filled in with their name, phone, service and car. They press send.
 - **Email delivery:** create a free form at [formspree.io](https://formspree.io) and put its endpoint
   (`https://formspree.io/f/xxxxxxx`) in `NEXT_PUBLIC_FORMSPREE_ENDPOINT` in `.github/workflows/deploy.yml`.

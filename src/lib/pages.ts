@@ -31,7 +31,7 @@ export const servicePages: ServicePageData[] = [
     nav: "PPF",
     title: "PPF & Clear Bra in Bensalem, PA | MST Auto Wraps",
     description:
-      "Clear and color paint protection film (PPF) in Bensalem, PA. Partial PPF from $150, full body from $3,000. Call or text 215-833-1552.",
+      "Clear and color paint protection film (PPF) in Bensalem, PA. Partial PPF from $150, full body from $3,000. Call or text 445-226-0808.",
     h1: "Paint Protection Film (PPF) in Bensalem, PA",
     eyebrow: "Clear bra · Color PPF",
     intro: [
@@ -56,7 +56,7 @@ export const servicePages: ServicePageData[] = [
       {
         h2: "How it works",
         body: [
-          "1. Call or text 215-833-1552, or send the form below with your car and the coverage you want.",
+          "1. Call or text 445-226-0808, or send the form below with your car and the coverage you want.",
           "2. We give you a price and pick a date.",
           "3. The paint is cleaned and prepped, the film is installed panel by panel, and edges are finished by hand.",
         ],
@@ -73,7 +73,7 @@ export const servicePages: ServicePageData[] = [
     nav: "Vinyl Wraps",
     title: "Vinyl Car Wraps in Bensalem, PA | MST Auto Wraps",
     description:
-      "Color change vinyl wraps, chrome delete, roof and accent wraps in Bensalem, PA. Full wraps from $2,500. Call or text 215-833-1552.",
+      "Color change vinyl wraps, chrome delete, roof and accent wraps in Bensalem, PA. Full wraps from $2,500. Call or text 445-226-0808.",
     h1: "Vinyl Car Wraps in Bensalem, PA",
     eyebrow: "Color change · Chrome delete",
     intro: [
@@ -98,7 +98,7 @@ export const servicePages: ServicePageData[] = [
       {
         h2: "How it works",
         body: [
-          "1. Call or text 215-833-1552, or send the form below with your car and the color you have in mind.",
+          "1. Call or text 445-226-0808, or send the form below with your car and the color you have in mind.",
           "2. We give you a price and pick a date.",
           "3. The car is cleaned and prepped, panels are wrapped one by one, and edges and seams are finished by hand.",
         ],
@@ -115,7 +115,7 @@ export const servicePages: ServicePageData[] = [
     nav: "Commercial Wraps",
     title: "Commercial Vehicle Wraps in Bensalem, PA | MST Auto Wraps",
     description:
-      "Commercial vehicle wraps, logos and lettering for vans, trucks and cars in Bensalem, PA and Philadelphia. Wraps from $1,500. Call 215-833-1552.",
+      "Commercial vehicle wraps, logos and lettering for vans, trucks and cars in Bensalem, PA and Philadelphia. Wraps from $1,500. Call 445-226-0808.",
     h1: "Commercial Vehicle Wraps & Lettering in Bensalem, PA",
     eyebrow: "Fleet · Vans · Lettering",
     intro: [
@@ -138,7 +138,7 @@ export const servicePages: ServicePageData[] = [
       {
         h2: "How it works",
         body: [
-          "1. Call or text 215-833-1552, or send the form below with the vehicle and what you want on it.",
+          "1. Call or text 445-226-0808, or send the form below with the vehicle and what you want on it.",
           "2. We agree on the layout and price, and pick a date.",
           "3. We install the wrap or lettering.",
         ],
@@ -171,7 +171,7 @@ export const cityPages: CityPageData[] = [
     nav: "Bensalem & Bucks County",
     title: "PPF & Car Wraps in Bensalem & Bucks County | MST Auto Wraps",
     description:
-      "PPF, vinyl wraps and commercial wraps from our private studio in Bensalem, PA, for drivers across Bucks County. Call or text 215-833-1552.",
+      "PPF, vinyl wraps and commercial wraps from our private studio in Bensalem, PA, for drivers across Bucks County. Call or text 445-226-0808.",
     h1: "PPF & Car Wraps in Bensalem and Bucks County",
     eyebrow: "Bensalem, PA 19020",
     intro: [
@@ -193,7 +193,7 @@ export const cityPages: CityPageData[] = [
     nav: "Main Line & King of Prussia",
     title: "PPF & Car Wraps on the Main Line, PA | MST Auto Wraps",
     description:
-      "PPF and vinyl wraps for King of Prussia, Bryn Mawr, Villanova, Wayne and Gladwyne drivers. Partial PPF from $150. Call or text 215-833-1552.",
+      "PPF and vinyl wraps for King of Prussia, Bryn Mawr, Villanova, Wayne and Gladwyne drivers. Partial PPF from $150. Call or text 445-226-0808.",
     h1: "PPF & Car Wraps on the Main Line",
     eyebrow: "King of Prussia · Bryn Mawr · Wayne",
     intro: [
@@ -215,7 +215,7 @@ export const cityPages: CityPageData[] = [
     nav: "Philadelphia",
     title: "PPF & Car Wraps in Philadelphia, PA | MST Auto Wraps",
     description:
-      "Clear & color PPF, vinyl car wraps and commercial wraps for Philadelphia drivers. Studio in nearby Bensalem. Call 215-833-1552.",
+      "Clear & color PPF, vinyl car wraps and commercial wraps for Philadelphia drivers. Studio in nearby Bensalem. Call 445-226-0808.",
     h1: "PPF & Car Wraps in Philadelphia",
     eyebrow: "Philadelphia, PA",
     intro: [
