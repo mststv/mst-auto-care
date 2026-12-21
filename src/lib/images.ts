@@ -10,10 +10,17 @@ export const photos = {
   ppfInstall: { src: "/images/work/ppf-install", w: 576, h: 490, alt: "Installer applying clear paint protection film to a black car's fender" },
   blueFront: { src: "/images/work/wrap-blue-front", w: 1320, h: 1464, alt: "BMW 5 Series wrapped in satin blue vinyl, front view in the studio" },
   blueDetail: { src: "/images/work/wrap-blue-detail", w: 903, h: 1600, alt: "Close-up of a satin blue vinyl wrap on a BMW" },
+  glsFront: { src: "/images/work/gls-matte-ppf-front", w: 808, h: 1132, alt: "Mercedes-Benz GLS with matte paint protection film, front view" },
+  glsHeadlight: { src: "/images/work/gls-matte-ppf-headlight", w: 768, h: 1124, alt: "Matte paint protection film around the headlight of a Mercedes-Benz GLS" },
+  glsSide: { src: "/images/work/gls-matte-ppf-side", w: 692, h: 1144, alt: "Mercedes-Benz GLS side with matte paint protection film" },
+  glsTaillight: { src: "/images/work/gls-matte-ppf-taillight", w: 756, h: 1120, alt: "Matte paint protection film on the rear of a Mercedes-Benz GLS" },
+  purpleBmw: { src: "/images/work/wrap-purple-bmw", w: 876, h: 579, alt: "BMW sedan wrapped in satin purple vinyl in the studio" },
 } satisfies Record<string, Photo>;
 
 export const images = {
-  services: { wraps: photos.matteBlack, ppf: photos.ppfInstall },
-  /** "Our Work" grid on the home page. */
-  work: [photos.matteBlack, photos.ppfInstall],
+  /** Background photo of the home page hero. */
+  hero: photos.blueFront,
+  services: { wraps: photos.matteBlack, ppf: photos.glsFront },
+  /** "Our work" grid on the home page: film work only (shown because there are 6+ film photos). */
+  work: [photos.glsFront, photos.blueFront, photos.matteBlack, photos.glsHeadlight, photos.purpleBmw, photos.blueDetail, photos.glsSide, photos.glsTaillight],
 };

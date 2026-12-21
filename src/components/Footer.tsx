@@ -53,6 +53,11 @@ export function Footer() {
             <a href={site.instagramUrl} target="_blank" rel="noopener noreferrer" aria-label={`Instagram ${site.instagramHandle}`} className="grid size-11 place-items-center border border-white/15 transition-colors hover:border-red hover:bg-red">
               <InstagramIcon className="size-4" />
             </a>
+            <a href={site.facebookUrl} target="_blank" rel="noopener noreferrer" aria-label="Facebook" className="grid size-11 place-items-center border border-white/15 transition-colors hover:border-red hover:bg-red">
+              <svg viewBox="0 0 24 24" fill="currentColor" className="size-4" aria-hidden>
+                <path d="M14 8.5V6.8c0-.8.2-1.3 1.4-1.3H17V2.2c-.3 0-1.3-.2-2.5-.2-2.5 0-4.2 1.5-4.2 4.3v2.2H7.6v3.6h2.7V22H14v-9.9h2.8l.4-3.6H14z" />
+              </svg>
+            </a>
           </div>
           <p className="text-xs text-white/50">{t.footer.languages}</p>
           <p className="flex gap-4 text-xs text-white/50">

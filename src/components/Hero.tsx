@@ -1,6 +1,8 @@
 import { MessageSquare, Phone, Star } from "lucide-react";
 import { site } from "@/lib/site";
 import { ButtonLink } from "./Button";
+import { SiteImage } from "./SiteImage";
+import { images } from "@/lib/images";
 import { dictionaries, type Locale } from "@/lib/content";
 
 /**
@@ -13,6 +15,16 @@ export function Hero({ locale = "en" }: { locale?: Locale }) {
 
   return (
     <section id="top" aria-labelledby="hero-title" className="grain relative isolate flex min-h-[100svh] items-end overflow-hidden">
+      <SiteImage
+        src={images.hero.src}
+        alt={images.hero.alt}
+        width={images.hero.w}
+        height={images.hero.h}
+        priority
+        sizes="(min-width:768px) 60vw, 100vw"
+        className="absolute inset-y-0 right-0 -z-20 h-full w-full object-cover opacity-60 md:w-[62%] md:opacity-70"
+      />
+      <div aria-hidden className="absolute inset-0 -z-10 bg-gradient-to-r from-ink/75 via-ink/60 to-ink/20 md:from-ink md:via-ink/80 md:to-ink/10" />
       <div aria-hidden className="absolute inset-0 -z-10 bg-gradient-to-t from-ink via-transparent to-ink/60" />
       <div aria-hidden className="absolute -bottom-40 right-[-10%] -z-10 h-[38rem] w-[60rem] rounded-full bg-red/20 blur-[120px]" />
       <div aria-hidden className="pointer-events-none absolute inset-x-0 bottom-0 -z-10 h-px overflow-hidden">
