@@ -148,6 +148,7 @@ export const servicePages: ServicePageData[] = [
     ],
     faqs: [
       { q: "How much does a commercial wrap cost?", a: "Commercial wraps start at $1,500 and logos & lettering start at $250. The final price depends on the vehicle and how much of it is covered." },
+      { q: "Is there a warranty?", a: "Yes. Every commercial wrap and lettering job is covered by our workmanship warranty." },
     ],
     schemaName: "Commercial Vehicle Wraps & Lettering",
   },
