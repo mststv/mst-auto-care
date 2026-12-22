@@ -4,12 +4,13 @@ export type Locale = "en" | "ru";
 type ServiceCopy = { title: string; text: string };
 
 export type Dictionary = {
-  nav: { services: string; wraps: string; ppf: string; ads: string; areas: string; work: string; why: string; contact: string; quote: string; menu: string; close: string };
+  nav: { services: string; wraps: string; ppf: string; ads: string; tint: string; detailing: string; areas: string; work: string; why: string; contact: string; quote: string; menu: string; close: string };
   hero: { eyebrow: string; h1: string; title: [string, string]; subtitle: string; ctaQuote: string; ctaWork: string; ctaCall: string; ctaText: string; scroll: string; tags: string[] };
   services: {
-    eyebrow: string; title: string; intro: string; wrapLabel: string; wrapIntro: string; ppfLabel: string; ppfIntro: string; adLabel: string; adIntro: string; cta: string; from: string; onRequest: string; more: string;
+    eyebrow: string; title: string; intro: string; wrapLabel: string; wrapIntro: string; ppfLabel: string; ppfIntro: string; adLabel: string; adIntro: string; tintLabel: string; tintIntro: string; detailLabel: string; detailIntro: string; cta: string; from: string; onRequest: string; more: string;
     colorChange: ServiceCopy; chromeDelete: ServiceCopy; roofWrap: ServiceCopy; accentWrap: ServiceCopy;
         ppfFront: ServiceCopy; ppfFull: ServiceCopy; ppfPartial: ServiceCopy; ppfColor: ServiceCopy; adWrap: ServiceCopy; adLettering: ServiceCopy;
+    tintWindows: ServiceCopy; detailInterior: ServiceCopy; detailExterior: ServiceCopy; detailFull: ServiceCopy;
   };
   gallery: { title: string; close: string; prev: string; next: string; open: string };
   reviews: { label: string; text: string };
@@ -26,28 +27,36 @@ export type Dictionary = {
 };
 
 const en: Dictionary = {
-  nav: { services: "Services", wraps: "Vinyl Wraps", ppf: "Paint Protection Film", ads: "Commercial", areas: "Areas", work: "Photos", why: "Why MST", contact: "Contact", quote: "Free Estimates", menu: "Open menu", close: "Close menu" },
+  nav: { services: "Services", wraps: "Vinyl Wraps", ppf: "Paint Protection Film", ads: "Commercial", tint: "Window Tint", detailing: "Detailing", areas: "Areas", work: "Photos", why: "Why MST", contact: "Contact", quote: "Free Estimates", menu: "Open menu", close: "Close menu" },
   hero: {
     eyebrow: "Paint Protection Film · Vinyl Wraps · PA / NJ",
     h1: "Paint Protection Film & Car Wraps in Bensalem, PA",
     title: ["TRANSFORM", "YOUR RIDE."],
-    subtitle: "Clear & color paint protection film, vinyl wraps and commercial wraps. Private studio in Bensalem, PA.",
+    subtitle: "Clear & color paint protection film, vinyl wraps and commercial wraps. Window tint and detailing too. Private studio in Bensalem, PA.",
     ctaCall: "Call",
     ctaText: "Text Us",
     ctaQuote: "Free Estimates",
     ctaWork: "View Our Work",
     scroll: "Scroll",
-    tags: ["Paint Protection Film", "Color Change", "Chrome Delete", "Roof Wraps"],
+    tags: ["Paint Protection Film", "Color Change", "Chrome Delete", "Window Tint", "Detailing"],
   },
   services: {
     eyebrow: "Services",
     title: "Our services.",
-    intro: "Paint protection film, vinyl wraps and vehicle advertising.",
+    intro: "Paint protection film, vinyl wraps, vehicle advertising, window tint and detailing.",
     wrapLabel: "Vinyl Wraps",
     ppfLabel: "Paint Protection Film",
     ppfIntro: "Clear or color film that protects your paint.",
     adLabel: "Vehicle Advertising",
     adIntro: "Put your business on your car.",
+    tintLabel: "Window Tint",
+    tintIntro: "Darker windows, less heat and glare.",
+    detailLabel: "Detailing",
+    detailIntro: "Deep clean inside and out.",
+    tintWindows: { title: "Window Tint", text: "Side and rear windows, windshield sun strip. Choose your shade." },
+    detailInterior: { title: "Interior Detailing", text: "Seats, carpets, panels and glass cleaned in depth." },
+    detailExterior: { title: "Exterior Detailing", text: "Hand wash, decontamination and sealant." },
+    detailFull: { title: "Full Detailing", text: "Interior and exterior together." },
     ppfFront: { title: "Full Front Paint Protection Film", text: "Bumper, hood, fenders and mirrors." },
     ppfFull: { title: "Full Body Paint Protection Film", text: "Every painted panel protected." },
     ppfPartial: { title: "Partial Paint Protection Film", text: "High-impact areas like the bumper or rocker panels." },
@@ -95,7 +104,7 @@ const en: Dictionary = {
     privacy: "We only use your details to respond to your request.",
     optional: "optional",
     again: "Send another request",
-    serviceOptions: ["Paint Protection Film", "Color Paint Protection Film", "Full Color Change Wrap", "Chrome Delete", "Roof Wrap", "Accent Wrap", "Commercial Wrap / Lettering", "Not sure yet"],
+    serviceOptions: ["Paint Protection Film", "Color Paint Protection Film", "Full Color Change Wrap", "Chrome Delete", "Roof Wrap", "Accent Wrap", "Commercial Wrap / Lettering", "Window Tint", "Detailing", "Not sure yet"],
   },
   contact: {
     eyebrow: "Contact",
@@ -118,32 +127,40 @@ const en: Dictionary = {
     languagesValue: "English / Russian",
     social: "Instagram",
   },
-  footer: { tagline: "Paint Protection Film & Vinyl Wraps", rights: "All rights reserved.", languages: "English / Russian" },
+  footer: { tagline: "Paint Protection Film, Vinyl Wraps, Window Tint & Detailing", rights: "All rights reserved.", languages: "English / Russian" },
 };
 
 const ru: Dictionary = {
-  nav: { services: "Услуги", wraps: "Винил", ppf: "Защитная плёнка", ads: "Реклама", areas: "Районы", work: "Фото", why: "Почему MST", contact: "Контакты", quote: "Бесплатная оценка", menu: "Открыть меню", close: "Закрыть меню" },
+  nav: { services: "Услуги", wraps: "Винил", ppf: "Защитная плёнка", ads: "Реклама", tint: "Тонировка", detailing: "Детейлинг", areas: "Районы", work: "Фото", why: "Почему MST", contact: "Контакты", quote: "Бесплатная оценка", menu: "Открыть меню", close: "Закрыть меню" },
   hero: {
     eyebrow: "Защитная плёнка · Оклейка винилом · PA / NJ",
     h1: "Защитная плёнка и оклейка авто винилом в Bensalem, PA",
     title: ["ПРЕОБРАЗИ", "СВОЁ АВТО."],
-    subtitle: "Прозрачная и цветная защитная плёнка, винил, рекламная оклейка. Закрытая студия в Bensalem, PA.",
+    subtitle: "Прозрачная и цветная защитная плёнка, винил, рекламная оклейка. А также тонировка и детейлинг. Закрытая студия в Bensalem, PA.",
     ctaCall: "Позвонить",
     ctaText: "Написать SMS",
     ctaQuote: "Бесплатная оценка",
     ctaWork: "Наши работы",
     scroll: "Вниз",
-    tags: ["Защитная плёнка", "Смена цвета", "Антихром", "Оклейка крыши"],
+    tags: ["Защитная плёнка", "Смена цвета", "Антихром", "Тонировка", "Детейлинг"],
   },
   services: {
     eyebrow: "Услуги",
     title: "Наши услуги.",
-    intro: "Защитная плёнка, оклейка винилом и реклама на авто.",
+    intro: "Защитная плёнка, оклейка винилом, реклама на авто, тонировка и детейлинг.",
     wrapLabel: "Оклейка винилом",
     ppfLabel: "Защитная плёнка",
     ppfIntro: "Прозрачная или цветная плёнка для защиты краски.",
     adLabel: "Реклама на авто",
     adIntro: "Ваш бизнес на вашей машине.",
+    tintLabel: "Тонировка",
+    tintIntro: "Темнее стёкла, меньше жары и бликов.",
+    detailLabel: "Детейлинг",
+    detailIntro: "Глубокая чистка снаружи и внутри.",
+    tintWindows: { title: "Тонировка стёкол", text: "Боковые и задние стёкла, полоса на лобовое. Степень затемнения на выбор." },
+    detailInterior: { title: "Детейлинг салона", text: "Глубокая чистка сидений, ковров, панелей и стёкол." },
+    detailExterior: { title: "Детейлинг кузова", text: "Ручная мойка, очистка и защитный силант." },
+    detailFull: { title: "Полный детейлинг", text: "Салон и кузов вместе." },
     ppfFront: { title: "Защитная плёнка: перед", text: "Бампер, капот, крылья и зеркала." },
     ppfFull: { title: "Защитная плёнка: весь кузов", text: "Защита всех окрашенных деталей." },
     ppfPartial: { title: "Частичная защитная плёнка", text: "Зоны риска: бампер, пороги и другие." },
@@ -191,7 +208,7 @@ const ru: Dictionary = {
     privacy: "Мы используем ваши данные только для ответа на заявку.",
     optional: "необязательно",
     again: "Отправить ещё одну заявку",
-    serviceOptions: ["Защитная плёнка", "Цветная защитная плёнка", "Полная смена цвета", "Антихром", "Оклейка крыши", "Акцентная оклейка", "Реклама на авто / надписи", "Пока не знаю"],
+    serviceOptions: ["Защитная плёнка", "Цветная защитная плёнка", "Полная смена цвета", "Антихром", "Оклейка крыши", "Акцентная оклейка", "Реклама на авто / надписи", "Тонировка", "Детейлинг", "Пока не знаю"],
   },
   contact: {
     eyebrow: "Контакты",
@@ -214,7 +231,7 @@ const ru: Dictionary = {
     languagesValue: "Английский / Русский",
     social: "Instagram",
   },
-  footer: { tagline: "Защитная плёнка и оклейка винилом", rights: "Все права защищены.", languages: "English / Русский" },
+  footer: { tagline: "Защитная плёнка, винил, тонировка и детейлинг", rights: "Все права защищены.", languages: "English / Русский" },
 };
 
 export const dictionaries: Record<Locale, Dictionary> = { en, ru };

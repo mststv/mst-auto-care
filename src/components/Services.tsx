@@ -1,4 +1,4 @@
-import { ArrowRight, BadgeDollarSign, CarFront, Layers, Megaphone, Paintbrush, Palette, Shield, ShieldCheck, ShieldHalf, SquareDashed } from "lucide-react";
+import { ArrowRight, Armchair, BadgeDollarSign, CarFront, Droplets, Layers, Megaphone, Paintbrush, Palette, Shield, ShieldCheck, ShieldHalf, Sparkles, SquareDashed, SunDim } from "lucide-react";
 import type { LucideIcon } from "lucide-react";
 import { SectionHeading } from "./SectionHeading";
 import { SiteImage } from "./SiteImage";
@@ -8,7 +8,7 @@ import { dictionaries, type Locale } from "@/lib/content";
 
 type Key = keyof typeof startingPrices;
 
-const categories: { id: "wraps" | "ppf" | "ads"; href: string; img: Photo | null; items: { key: Key; Icon: LucideIcon }[] }[] = [
+const categories: { id: "wraps" | "ppf" | "ads" | "tint" | "detailing"; href: string; img: Photo | null; items: { key: Key; Icon: LucideIcon }[] }[] = [
   {
     id: "ppf",
     href: "/ppf/",
@@ -40,6 +40,24 @@ const categories: { id: "wraps" | "ppf" | "ads"; href: string; img: Photo | null
       { key: "adLettering", Icon: BadgeDollarSign },
     ],
   },
+  {
+    id: "tint",
+    href: "/window-tint/",
+    img: null,
+    items: [
+      { key: "tintWindows", Icon: SunDim },
+    ],
+  },
+  {
+    id: "detailing",
+    href: "/detailing/",
+    img: images.services.detailing,
+    items: [
+      { key: "detailInterior", Icon: Armchair },
+      { key: "detailExterior", Icon: Droplets },
+      { key: "detailFull", Icon: Sparkles },
+    ],
+  },
 ];
 
 export const fmtPrice = (n: number, locale: Locale = "en") =>
@@ -48,8 +66,8 @@ export const fmtPrice = (n: number, locale: Locale = "en") =>
 /** All service categories with every service and its starting price, each linking to its own page. */
 export function Services({ locale = "en" }: { locale?: Locale }) {
   const s = dictionaries[locale].services;
-  const label = { wraps: s.wrapLabel, ppf: s.ppfLabel, ads: s.adLabel };
-  const intro = { wraps: s.wrapIntro, ppf: s.ppfIntro, ads: s.adIntro };
+  const label = { wraps: s.wrapLabel, ppf: s.ppfLabel, ads: s.adLabel, tint: s.tintLabel, detailing: s.detailLabel };
+  const intro = { wraps: s.wrapIntro, ppf: s.ppfIntro, ads: s.adIntro, tint: s.tintIntro, detailing: s.detailIntro };
 
   return (
     <section id="services" aria-labelledby="services-title" className="relative py-24 md:py-32">
