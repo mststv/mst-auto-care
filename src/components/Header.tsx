@@ -59,7 +59,6 @@ export function Header() {
     { href: "/ppf/", label: t.nav.ppf },
     { href: "/vinyl-wraps/", label: t.nav.wraps },
     { href: "/commercial-wraps/", label: t.nav.ads },
-    { href: "/window-tint/", label: t.nav.tint },
     { href: "/detailing/", label: t.nav.detailing },
     { href: `${home}#areas`, label: t.nav.areas },
     { href: `${home}#contact`, label: t.nav.contact },

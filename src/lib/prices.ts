@@ -22,8 +22,8 @@ export const startingPrices: Record<
   adLettering: 250,
   // Window tint from $50 (owner, 2026-12-22).
   tintWindows: 50,
-  // Detailing from $99 (owner, 2026-12-22). Full detailing price not set yet.
-  detailInterior: 99,
+  // Detailing (owner, 2026-12-22): interior from $149, exterior from $99, full from $199.
+  detailInterior: 149,
   detailExterior: 99,
-  detailFull: null,
+  detailFull: 199,
 };
