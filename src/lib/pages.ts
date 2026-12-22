@@ -157,16 +157,17 @@ export const servicePages: ServicePageData[] = [
     nav: "Window Tint",
     title: "Car Window Tint in Bensalem, PA | MST Auto Wraps",
     description:
-      "Car window tint in Bensalem, PA, from $50: side and rear windows and windshield sun strips. Private studio. Call or text 445-226-0808.",
-    h1: "Car Window Tint in Bensalem, PA",
-    eyebrow: "Side & rear windows · Sun strip",
+      "Car window tint and headlight & taillight tint in Bensalem, PA, from $50. Private studio. Call or text 445-226-0808.",
+    h1: "Car Window & Light Tint in Bensalem, PA",
+    eyebrow: "Windows · Headlights · Taillights",
     intro: [
       "Window tint makes your car more private, keeps the cabin cooler and cuts glare from the sun and headlights.",
+      "We also tint headlights and taillights with film for a darker, smoked look.",
     ],
-    image: null,
+    image: { src: "/images/work/tint-taillights-before-after", w: 1600, h: 1200, alt: "BMW 5 Series taillights side by side: stock on the left, tinted on the right" },
     offerTitle: "Window tint services",
     offers: [
-      { key: "tintWindows", title: "Window Tint", text: "Side and rear windows or a sun strip across the top of the windshield. You choose how dark." },
+      { key: "tintWindows", title: "Window & Light Tint", text: "Side and rear windows, a sun strip across the top of the windshield, or smoked headlights and taillights. You choose how dark." },
     ],
     sections: [
       {
@@ -185,7 +186,7 @@ export const servicePages: ServicePageData[] = [
       },
     ],
     faqs: [
-      { q: "How much does window tint cost?", a: "Window tint starts at $50. The final price depends on the car and which windows you want tinted. Call or text 445-226-0808 with the make and model and we will give you a price." },
+      { q: "How much does window tint cost?", a: "Tint starts at $50. The final price depends on the car and what you want tinted. Call or text 445-226-0808 with the make and model and we will give you a price." },
     ],
     schemaName: "Car Window Tinting",
   },

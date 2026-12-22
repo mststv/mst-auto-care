@@ -17,12 +17,14 @@ export const photos = {
   purpleBmw: { src: "/images/work/wrap-purple-bmw", w: 876, h: 579, alt: "BMW sedan wrapped in satin purple vinyl in the studio" },
   detailInterior: { src: "/images/work/detailing-jeep-interior", w: 1320, h: 1945, alt: "Clean Jeep Grand Cherokee interior after detailing" },
   detailWheel: { src: "/images/work/detailing-bmw-steering-wheel", w: 1320, h: 1442, alt: "BMW steering wheel and dashboard after interior detailing" },
+  tintTaillights: { src: "/images/work/tint-taillights-before-after", w: 1600, h: 1200, alt: "BMW 5 Series taillights side by side: stock on the left, tinted on the right" },
+  tintTaillight: { src: "/images/work/tint-taillight", w: 1200, h: 1600, alt: "Tinted BMW 5 Series taillight" },
 } satisfies Record<string, Photo>;
 
 export const images = {
   /** Background photo of the home page hero. */
   hero: photos.glsFront,
-  services: { wraps: photos.matteBlack, ppf: photos.glsFront, detailing: photos.detailInterior },
+  services: { wraps: photos.matteBlack, ppf: photos.glsFront, detailing: photos.detailInterior, tint: photos.tintTaillights },
   /** "Our work" grid on the home page: film work only. */
   work: [photos.glsFront, photos.blueFront, photos.matteBlack, photos.glsHeadlight, photos.purpleBmw, photos.blueDetail, photos.glsSide, photos.glsTaillight],
 };
