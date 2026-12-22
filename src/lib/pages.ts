@@ -195,7 +195,7 @@ export const servicePages: ServicePageData[] = [
     nav: "Detailing",
     title: "Car Detailing in Bensalem, PA | MST Auto Wraps",
     description:
-      "Car detailing in Bensalem, PA: exterior from $99, interior from $149, full detail from $199, plus window and light tint from $50. Call or text 445-226-0808.",
+      "Car detailing in Bensalem, PA: exterior from $99, interior from $149, full detail from $199, plus window tint from $50. Call or text 445-226-0808.",
     h1: "Car Detailing in Bensalem, PA",
     eyebrow: "Interior · Exterior · Full detail · Tint",
     intro: [
@@ -207,7 +207,7 @@ export const servicePages: ServicePageData[] = [
       { key: "detailInterior", title: "Interior Detailing", text: "Seats, carpets, mats, panels and glass cleaned in depth." },
       { key: "detailExterior", title: "Exterior Detailing", text: "Hand wash, decontamination and sealant." },
       { key: "detailFull", title: "Full Detailing", text: "Interior and exterior together." },
-      { key: "tintWindows", title: "Window & Light Tint", text: "Side and rear windows, windshield sun strip, headlight and taillight tint." },
+      { key: "tintWindows", title: "Window Tint", text: "Side and rear windows and a windshield sun strip." },
     ],
     sections: [
       {
