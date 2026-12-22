@@ -5,7 +5,9 @@
 export const startingPrices: Record<
   | "colorChange" | "chromeDelete" | "roofWrap" | "accentWrap"
   | "ppfFront" | "ppfFull" | "ppfPartial" | "ppfColor"
-  | "adWrap" | "adLettering",
+  | "adWrap" | "adLettering"
+  | "tintWindows" | "tintStrip"
+  | "detailInterior" | "detailExterior" | "detailFull",
   number | null
 > = {
   colorChange: 2500,
@@ -18,4 +20,10 @@ export const startingPrices: Record<
   ppfPartial: 150,
   adWrap: 1500,
   adLettering: 250,
+  // Window tint and detailing: prices not set yet, shown as "Price on request".
+  tintWindows: null,
+  tintStrip: null,
+  detailInterior: null,
+  detailExterior: null,
+  detailFull: null,
 };

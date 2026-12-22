@@ -149,6 +149,77 @@ export const servicePages: ServicePageData[] = [
     ],
     schemaName: "Commercial Vehicle Wraps & Lettering",
   },
+  {
+    slug: "window-tint",
+    nav: "Window Tint",
+    title: "Car Window Tint in Bensalem, PA | MST Auto Wraps",
+    description:
+      "Car window tint in Bensalem, PA: side and rear windows and windshield sun strips. Private studio. Call or text 445-226-0808 for a price.",
+    h1: "Car Window Tint in Bensalem, PA",
+    eyebrow: "Side & rear windows · Sun strip",
+    intro: [
+      "Window tint makes your car more private, keeps the cabin cooler and cuts glare from the sun and headlights.",
+    ],
+    image: null,
+    offerTitle: "Window tint services",
+    offers: [
+      { key: "tintWindows", title: "Window Tint", text: "Side and rear windows. You choose how dark." },
+      { key: "tintStrip", title: "Windshield Sun Strip", text: "A tinted strip across the top of the windshield." },
+    ],
+    sections: [
+      {
+        h2: "How dark can I go?",
+        body: [
+          "Tell us the car and how dark you want the windows, and we will help you pick a shade.",
+        ],
+      },
+      {
+        h2: "How it works",
+        body: [
+          "1. Call or text 445-226-0808, or send the form below with your car and the windows you want tinted.",
+          "2. We give you a price and pick a date.",
+          "3. The glass is cleaned, the film is cut to fit and installed from the inside.",
+        ],
+      },
+    ],
+    faqs: [
+      { q: "How much does window tint cost?", a: "It depends on the car and which windows you want tinted. Call or text 445-226-0808 with the make and model and we will give you a price." },
+    ],
+    schemaName: "Car Window Tinting",
+  },
+  {
+    slug: "detailing",
+    nav: "Detailing",
+    title: "Car Detailing in Bensalem, PA | MST Auto Wraps",
+    description:
+      "Interior, exterior and full car detailing in Bensalem, PA. Private studio. Call or text 445-226-0808 for a price.",
+    h1: "Car Detailing in Bensalem, PA",
+    eyebrow: "Interior · Exterior · Full detail",
+    intro: [
+      "A deep clean for your car, inside and out. Also the right first step before paint protection film or a wrap.",
+    ],
+    image: null,
+    offerTitle: "Detailing services",
+    offers: [
+      { key: "detailInterior", title: "Interior Detailing", text: "Seats, carpets, mats, panels and glass cleaned in depth." },
+      { key: "detailExterior", title: "Exterior Detailing", text: "Hand wash, decontamination and sealant." },
+      { key: "detailFull", title: "Full Detailing", text: "Interior and exterior together." },
+    ],
+    sections: [
+      {
+        h2: "How it works",
+        body: [
+          "1. Call or text 445-226-0808, or send the form below with your car and what it needs.",
+          "2. We give you a price and pick a date.",
+          "3. Bring the car to our private studio in Bensalem.",
+        ],
+      },
+    ],
+    faqs: [
+      { q: "How much does detailing cost?", a: "It depends on the size of the car and its condition. Call or text 445-226-0808 and we will give you a price." },
+    ],
+    schemaName: "Car Detailing",
+  },
 ];
 
 export type CityPageData = {

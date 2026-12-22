@@ -59,6 +59,8 @@ export function Header() {
     { href: "/ppf/", label: t.nav.ppf },
     { href: "/vinyl-wraps/", label: t.nav.wraps },
     { href: "/commercial-wraps/", label: t.nav.ads },
+    { href: "/window-tint/", label: t.nav.tint },
+    { href: "/detailing/", label: t.nav.detailing },
     { href: `${home}#areas`, label: t.nav.areas },
     { href: `${home}#contact`, label: t.nav.contact },
   ];
@@ -78,13 +80,13 @@ export function Header() {
             <Logo />
           </a>
 
-          <nav aria-label="Main" className="hidden lg:block">
-            <ul className="flex items-center gap-8 xl:gap-10">
+          <nav aria-label="Main" className="hidden xl:block">
+            <ul className="flex items-center gap-6 2xl:gap-9">
               {links.map((l) => (
                 <li key={l.href}>
                   <a
                     href={l.href}
-                    className="relative font-display text-[0.8rem] font-medium uppercase tracking-[0.22em] text-white/70 transition-colors hover:text-white after:absolute after:-bottom-1.5 after:left-0 after:h-px after:w-0 after:bg-red after:transition-all after:duration-300 hover:after:w-full"
+                    className="relative whitespace-nowrap font-display text-[0.8rem] font-medium uppercase tracking-[0.16em] text-white/70 transition-colors hover:text-white after:absolute after:-bottom-1.5 after:left-0 after:h-px after:w-0 after:bg-red after:transition-all after:duration-300 hover:after:w-full"
                   >
                     {l.label}
                   </a>
@@ -95,7 +97,7 @@ export function Header() {
 
           <div className="flex items-center gap-5">
             <LangToggle className="hidden sm:flex" />
-            <a href={site.phoneHref} className="hidden items-center gap-2 text-sm text-white/80 transition-colors hover:text-white xl:flex">
+            <a href={site.phoneHref} className="hidden items-center gap-2 text-sm text-white/80 transition-colors hover:text-white 2xl:flex">
               <Phone className="size-4 text-red" aria-hidden />
               {site.phoneDisplay}
             </a>
@@ -121,7 +123,7 @@ export function Header() {
               aria-label={t.nav.menu}
               aria-expanded={open}
               aria-controls="mobile-menu"
-              className="grid size-11 place-items-center border border-white/15 lg:hidden"
+              className="grid size-11 place-items-center border border-white/15 xl:hidden"
             >
               <Menu className="size-5" />
             </button>
@@ -135,7 +137,7 @@ export function Header() {
             role="dialog"
             aria-modal="true"
             aria-label="Menu"
-            className="animate-fade-in fixed inset-0 z-[60] flex flex-col bg-ink/98 backdrop-blur-xl lg:hidden"
+            className="animate-fade-in fixed inset-0 z-[60] flex flex-col bg-ink/98 backdrop-blur-xl xl:hidden"
           >
             <div className="container-x flex items-center justify-between py-5">
               <Logo />
