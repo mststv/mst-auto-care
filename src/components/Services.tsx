@@ -41,14 +41,6 @@ const categories: { id: "wraps" | "ppf" | "ads" | "tint" | "detailing"; href: st
     ],
   },
   {
-    id: "tint",
-    href: "/window-tint/",
-    img: images.services.tint,
-    items: [
-      { key: "tintWindows", Icon: SunDim },
-    ],
-  },
-  {
     id: "detailing",
     href: "/detailing/",
     img: images.services.detailing,
@@ -56,6 +48,7 @@ const categories: { id: "wraps" | "ppf" | "ads" | "tint" | "detailing"; href: st
       { key: "detailInterior", Icon: Armchair },
       { key: "detailExterior", Icon: Droplets },
       { key: "detailFull", Icon: Sparkles },
+      { key: "tintWindows", Icon: SunDim },
     ],
   },
 ];
@@ -74,7 +67,7 @@ export function Services({ locale = "en" }: { locale?: Locale }) {
       <div className="container-x">
         <SectionHeading id="services-title" eyebrow={s.eyebrow} title={s.title} intro={s.intro} />
 
-        <div className="mt-12 grid gap-6 md:mt-16 lg:grid-cols-3">
+        <div className="mt-12 grid gap-6 md:mt-16 lg:grid-cols-2">
           {categories.map((c) => (
             <article key={c.id} aria-labelledby={`cat-${c.id}`} className="flex flex-col border border-line bg-ink-2">
               <a href={c.href} className="group relative flex min-h-[10rem] items-end overflow-hidden md:min-h-[12rem]">
@@ -84,7 +77,7 @@ export function Services({ locale = "en" }: { locale?: Locale }) {
                     alt={c.img.alt}
                     width={c.img.w}
                     height={c.img.h}
-                    sizes="(min-width:1024px) 30vw, 100vw"
+                    sizes="(min-width:1024px) 45vw, 100vw"
                     className="absolute inset-0 size-full object-cover opacity-50 transition-all duration-700 ease-out-expo group-hover:scale-105 group-hover:opacity-70"
                   />
                 )}
