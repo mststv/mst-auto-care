@@ -43,7 +43,7 @@ const categories: { id: "wraps" | "ppf" | "ads" | "tint" | "detailing"; href: st
   {
     id: "tint",
     href: "/window-tint/",
-    img: null,
+    img: images.services.tint,
     items: [
       { key: "tintWindows", Icon: SunDim },
     ],
