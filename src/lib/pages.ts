@@ -154,7 +154,7 @@ export const servicePages: ServicePageData[] = [
     nav: "Window Tint",
     title: "Car Window Tint in Bensalem, PA | MST Auto Wraps",
     description:
-      "Car window tint in Bensalem, PA: side and rear windows and windshield sun strips. Private studio. Call or text 445-226-0808 for a price.",
+      "Car window tint in Bensalem, PA, from $50: side and rear windows and windshield sun strips. Private studio. Call or text 445-226-0808.",
     h1: "Car Window Tint in Bensalem, PA",
     eyebrow: "Side & rear windows · Sun strip",
     intro: [
@@ -163,8 +163,7 @@ export const servicePages: ServicePageData[] = [
     image: null,
     offerTitle: "Window tint services",
     offers: [
-      { key: "tintWindows", title: "Window Tint", text: "Side and rear windows. You choose how dark." },
-      { key: "tintStrip", title: "Windshield Sun Strip", text: "A tinted strip across the top of the windshield." },
+      { key: "tintWindows", title: "Window Tint", text: "Side and rear windows or a sun strip across the top of the windshield. You choose how dark." },
     ],
     sections: [
       {
@@ -183,7 +182,7 @@ export const servicePages: ServicePageData[] = [
       },
     ],
     faqs: [
-      { q: "How much does window tint cost?", a: "It depends on the car and which windows you want tinted. Call or text 445-226-0808 with the make and model and we will give you a price." },
+      { q: "How much does window tint cost?", a: "Window tint starts at $50. The final price depends on the car and which windows you want tinted. Call or text 445-226-0808 with the make and model and we will give you a price." },
     ],
     schemaName: "Car Window Tinting",
   },
@@ -192,13 +191,13 @@ export const servicePages: ServicePageData[] = [
     nav: "Detailing",
     title: "Car Detailing in Bensalem, PA | MST Auto Wraps",
     description:
-      "Interior, exterior and full car detailing in Bensalem, PA. Private studio. Call or text 445-226-0808 for a price.",
+      "Interior, exterior and full car detailing in Bensalem, PA, from $99. Private studio. Call or text 445-226-0808.",
     h1: "Car Detailing in Bensalem, PA",
     eyebrow: "Interior · Exterior · Full detail",
     intro: [
       "A deep clean for your car, inside and out. Also the right first step before paint protection film or a wrap.",
     ],
-    image: null,
+    image: { src: "/images/work/detailing-bmw-steering-wheel", w: 1320, h: 1442, alt: "BMW steering wheel and dashboard after interior detailing" },
     offerTitle: "Detailing services",
     offers: [
       { key: "detailInterior", title: "Interior Detailing", text: "Seats, carpets, mats, panels and glass cleaned in depth." },
@@ -216,7 +215,7 @@ export const servicePages: ServicePageData[] = [
       },
     ],
     faqs: [
-      { q: "How much does detailing cost?", a: "It depends on the size of the car and its condition. Call or text 445-226-0808 and we will give you a price." },
+      { q: "How much does detailing cost?", a: "Interior or exterior detailing starts at $99. The final price depends on the size of the car and its condition. Call or text 445-226-0808 and we will give you a price." },
     ],
     schemaName: "Car Detailing",
   },

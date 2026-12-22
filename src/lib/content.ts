@@ -10,7 +10,7 @@ export type Dictionary = {
     eyebrow: string; title: string; intro: string; wrapLabel: string; wrapIntro: string; ppfLabel: string; ppfIntro: string; adLabel: string; adIntro: string; tintLabel: string; tintIntro: string; detailLabel: string; detailIntro: string; cta: string; from: string; onRequest: string; more: string;
     colorChange: ServiceCopy; chromeDelete: ServiceCopy; roofWrap: ServiceCopy; accentWrap: ServiceCopy;
         ppfFront: ServiceCopy; ppfFull: ServiceCopy; ppfPartial: ServiceCopy; ppfColor: ServiceCopy; adWrap: ServiceCopy; adLettering: ServiceCopy;
-    tintWindows: ServiceCopy; tintStrip: ServiceCopy; detailInterior: ServiceCopy; detailExterior: ServiceCopy; detailFull: ServiceCopy;
+    tintWindows: ServiceCopy; detailInterior: ServiceCopy; detailExterior: ServiceCopy; detailFull: ServiceCopy;
   };
   gallery: { title: string; close: string; prev: string; next: string; open: string };
   reviews: { label: string; text: string };
@@ -53,8 +53,7 @@ const en: Dictionary = {
     tintIntro: "Darker windows, less heat and glare.",
     detailLabel: "Detailing",
     detailIntro: "Deep clean inside and out.",
-    tintWindows: { title: "Window Tint", text: "Side and rear windows. Choose your shade." },
-    tintStrip: { title: "Windshield Sun Strip", text: "Tinted strip across the top of the windshield." },
+    tintWindows: { title: "Window Tint", text: "Side and rear windows, windshield sun strip. Choose your shade." },
     detailInterior: { title: "Interior Detailing", text: "Seats, carpets, panels and glass cleaned in depth." },
     detailExterior: { title: "Exterior Detailing", text: "Hand wash, decontamination and sealant." },
     detailFull: { title: "Full Detailing", text: "Interior and exterior together." },
@@ -158,8 +157,7 @@ const ru: Dictionary = {
     tintIntro: "Темнее стёкла, меньше жары и бликов.",
     detailLabel: "Детейлинг",
     detailIntro: "Глубокая чистка снаружи и внутри.",
-    tintWindows: { title: "Тонировка стёкол", text: "Боковые и задние стёкла. Степень затемнения на выбор." },
-    tintStrip: { title: "Полоса на лобовое", text: "Тонированная полоса вверху лобового стекла." },
+    tintWindows: { title: "Тонировка стёкол", text: "Боковые и задние стёкла, полоса на лобовое. Степень затемнения на выбор." },
     detailInterior: { title: "Детейлинг салона", text: "Глубокая чистка сидений, ковров, панелей и стёкол." },
     detailExterior: { title: "Детейлинг кузова", text: "Ручная мойка, очистка и защитный силант." },
     detailFull: { title: "Полный детейлинг", text: "Салон и кузов вместе." },

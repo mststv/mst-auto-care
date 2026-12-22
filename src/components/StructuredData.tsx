@@ -35,7 +35,7 @@ export function StructuredData() {
     ...(site.email && { email: site.email }),
     image: `${site.url}/og.png`,
     logo: `${site.url}/icon.png`,
-    priceRange: "$150 - $3,500",
+    priceRange: "$50 - $3,500",
     currenciesAccepted: "USD",
     address: {
       "@type": "PostalAddress",
@@ -81,7 +81,6 @@ export function StructuredData() {
         offer("Commercial Vehicle Wraps", "adWrap", "/commercial-wraps/"),
         offer("Vehicle Logos & Lettering", "adLettering", "/commercial-wraps/"),
         offer("Car Window Tint", "tintWindows", "/window-tint/"),
-        offer("Windshield Sun Strip", "tintStrip", "/window-tint/"),
         offer("Interior Detailing", "detailInterior", "/detailing/"),
         offer("Exterior Detailing", "detailExterior", "/detailing/"),
         offer("Full Car Detailing", "detailFull", "/detailing/"),

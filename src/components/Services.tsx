@@ -1,4 +1,4 @@
-import { ArrowRight, Armchair, BadgeDollarSign, CarFront, Droplets, Layers, Megaphone, Paintbrush, Palette, Shield, ShieldCheck, ShieldHalf, Sparkles, SquareDashed, Sun, SunDim } from "lucide-react";
+import { ArrowRight, Armchair, BadgeDollarSign, CarFront, Droplets, Layers, Megaphone, Paintbrush, Palette, Shield, ShieldCheck, ShieldHalf, Sparkles, SquareDashed, SunDim } from "lucide-react";
 import type { LucideIcon } from "lucide-react";
 import { SectionHeading } from "./SectionHeading";
 import { SiteImage } from "./SiteImage";
@@ -46,13 +46,12 @@ const categories: { id: "wraps" | "ppf" | "ads" | "tint" | "detailing"; href: st
     img: null,
     items: [
       { key: "tintWindows", Icon: SunDim },
-      { key: "tintStrip", Icon: Sun },
     ],
   },
   {
     id: "detailing",
     href: "/detailing/",
-    img: null,
+    img: images.services.detailing,
     items: [
       { key: "detailInterior", Icon: Armchair },
       { key: "detailExterior", Icon: Droplets },
