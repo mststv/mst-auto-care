@@ -37,7 +37,7 @@ export const servicePages: ServicePageData[] = [
     intro: [
       "Paint protection film is a clear (or colored) urethane film installed over your factory paint. It takes the rock chips, road debris and light scratches so your paint does not.",
     ],
-    image: { src: "/images/work/ppf-install", w: 576, h: 490, alt: "Installer squeegeeing clear paint protection film onto a black car's front fender" },
+    image: { src: "/images/work/gls-matte-ppf-front", w: 808, h: 1132, alt: "Mercedes-Benz GLS with matte paint protection film, front view" },
     offerTitle: "Paint protection film packages and starting prices",
     offers: [
       { key: "ppfPartial", title: "Partial Paint Protection Film", text: "High-impact areas only, like the front bumper, rocker panels, door edges or door cups." },
@@ -65,6 +65,7 @@ export const servicePages: ServicePageData[] = [
     faqs: [
       { q: "How much does paint protection film cost?", a: "Partial paint protection film starts at $150, full front at $1,500, full body clear at $3,000 and full color at $3,500. The final price depends on the car and the coverage." },
       { q: "Is paint protection film the same as a clear bra?", a: "Yes. \"Clear bra\" is the older name for clear paint protection film on the front of the car." },
+      { q: "Is there a warranty?", a: "Yes. Every paint protection film install is covered by our workmanship warranty." },
     ],
     schemaName: "Paint Protection Film Installation",
   },
@@ -107,6 +108,7 @@ export const servicePages: ServicePageData[] = [
     faqs: [
       { q: "How much does a car wrap cost?", a: "A full color change wrap starts at $2,500. Chrome delete starts at $300, a roof wrap at $300 and accent wraps at $150. The final price depends on the car and the film." },
       { q: "Will a wrap damage my paint?", a: "A vinyl wrap goes over your factory paint and keeps it covered while the wrap is on." },
+      { q: "Is there a warranty?", a: "Yes. Every wrap is covered by our workmanship warranty." },
     ],
     schemaName: "Vinyl Car Wrap Installation",
   },
@@ -146,6 +148,7 @@ export const servicePages: ServicePageData[] = [
     ],
     faqs: [
       { q: "How much does a commercial wrap cost?", a: "Commercial wraps start at $1,500 and logos & lettering start at $250. The final price depends on the vehicle and how much of it is covered." },
+      { q: "Is there a warranty?", a: "Yes. Every commercial wrap and lettering job is covered by our workmanship warranty." },
     ],
     schemaName: "Commercial Vehicle Wraps & Lettering",
   },
