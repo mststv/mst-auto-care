@@ -19,7 +19,7 @@ export const photos = {
 
 export const images = {
   /** Background photo of the home page hero. */
-  hero: photos.blueFront,
+  hero: photos.glsFront,
   services: { wraps: photos.matteBlack, ppf: photos.glsFront },
   /** "Our work" grid on the home page: film work only (shown because there are 6+ film photos). */
   work: [photos.glsFront, photos.blueFront, photos.matteBlack, photos.glsHeadlight, photos.purpleBmw, photos.blueDetail, photos.glsSide, photos.glsTaillight],

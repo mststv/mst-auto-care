@@ -22,7 +22,7 @@ export function Hero({ locale = "en" }: { locale?: Locale }) {
         height={images.hero.h}
         priority
         sizes="(min-width:768px) 60vw, 100vw"
-        className="absolute inset-y-0 right-0 -z-20 h-full w-full object-cover opacity-60 md:w-[62%] md:opacity-70"
+        className="absolute inset-y-0 right-0 -z-20 h-full w-full object-cover object-[50%_40%] opacity-60 md:w-[62%] md:opacity-70"
       />
       <div aria-hidden className="absolute inset-0 -z-10 bg-gradient-to-r from-ink/75 via-ink/60 to-ink/20 md:from-ink md:via-ink/80 md:to-ink/10" />
       <div aria-hidden className="absolute inset-0 -z-10 bg-gradient-to-t from-ink via-transparent to-ink/60" />
