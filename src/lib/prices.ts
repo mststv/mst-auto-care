@@ -5,7 +5,9 @@
 export const startingPrices: Record<
   | "colorChange" | "chromeDelete" | "roofWrap" | "accentWrap"
   | "ppfFront" | "ppfFull" | "ppfPartial" | "ppfColor"
-  | "adWrap" | "adLettering",
+  | "adWrap" | "adLettering"
+  | "tintWindows"
+  | "detailInterior" | "detailExterior" | "detailFull",
   number | null
 > = {
   colorChange: 2500,
@@ -18,4 +20,10 @@ export const startingPrices: Record<
   ppfPartial: 150,
   adWrap: 1500,
   adLettering: 250,
+  // Window tint from $50 (owner, 2026-12-22).
+  tintWindows: 50,
+  // Detailing from $99 (owner, 2026-12-22). Full detailing price not set yet.
+  detailInterior: 99,
+  detailExterior: 99,
+  detailFull: null,
 };

@@ -11,7 +11,7 @@ export default function PrivacyPage() {
   return (
     <LegalPage title="Privacy Policy" updated="November 15, 2026">
       <p>
-        {site.name} (&ldquo;we&rdquo;, &ldquo;us&rdquo;) installs vinyl wraps, paint protection film and commercial wraps in
+        {site.name} (&ldquo;we&rdquo;, &ldquo;us&rdquo;) installs vinyl wraps, paint protection film and commercial wraps, and provides window tint and detailing, in
         Pennsylvania and New Jersey. This policy explains what information we collect when you contact us through this
         website, by phone or text, through Google Business Profile messaging, or on social media, and how we use it.
       </p>

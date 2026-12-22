@@ -15,12 +15,14 @@ export const photos = {
   glsSide: { src: "/images/work/gls-matte-ppf-side", w: 692, h: 1144, alt: "Mercedes-Benz GLS side with matte paint protection film" },
   glsTaillight: { src: "/images/work/gls-matte-ppf-taillight", w: 756, h: 1120, alt: "Matte paint protection film on the rear of a Mercedes-Benz GLS" },
   purpleBmw: { src: "/images/work/wrap-purple-bmw", w: 876, h: 579, alt: "BMW sedan wrapped in satin purple vinyl in the studio" },
+  detailInterior: { src: "/images/work/detailing-jeep-interior", w: 1320, h: 1945, alt: "Clean Jeep Grand Cherokee interior after detailing" },
+  detailWheel: { src: "/images/work/detailing-bmw-steering-wheel", w: 1320, h: 1442, alt: "BMW steering wheel and dashboard after interior detailing" },
 } satisfies Record<string, Photo>;
 
 export const images = {
   /** Background photo of the home page hero. */
   hero: photos.glsFront,
-  services: { wraps: photos.matteBlack, ppf: photos.glsFront },
-  /** "Our work" grid on the home page: film work only (shown because there are 6+ film photos). */
+  services: { wraps: photos.matteBlack, ppf: photos.glsFront, detailing: photos.detailInterior },
+  /** "Our work" grid on the home page: film work only. */
   work: [photos.glsFront, photos.blueFront, photos.matteBlack, photos.glsHeadlight, photos.purpleBmw, photos.blueDetail, photos.glsSide, photos.glsTaillight],
 };

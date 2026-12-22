@@ -29,13 +29,13 @@ export function StructuredData() {
     "@id": businessId,
     name: site.name,
     description:
-      "Clear and color paint protection film, vinyl car wraps, chrome delete, roof and accent wraps, and commercial vehicle wraps. Private studio in Bensalem, PA.",
+      "Clear and color paint protection film, vinyl car wraps, chrome delete, roof and accent wraps, commercial vehicle wraps, window tint and car detailing. Private studio in Bensalem, PA.",
     url: `${site.url}/`,
     telephone: "+1-445-226-0808",
     ...(site.email && { email: site.email }),
     image: `${site.url}/og.png`,
     logo: `${site.url}/icon.png`,
-    priceRange: "$150 - $3,500",
+    priceRange: "$50 - $3,500",
     currenciesAccepted: "USD",
     address: {
       "@type": "PostalAddress",
@@ -68,7 +68,7 @@ export function StructuredData() {
     knowsLanguage: ["en", "ru"],
     hasOfferCatalog: {
       "@type": "OfferCatalog",
-      name: "Paint Protection Film, Vinyl Wraps & Commercial Wraps",
+      name: "Paint Protection Film, Vinyl Wraps, Commercial Wraps, Window Tint & Detailing",
       itemListElement: [
         offer("Partial Paint Protection Film", "ppfPartial", "/ppf/"),
         offer("Full Front Paint Protection Film", "ppfFront", "/ppf/"),
@@ -80,6 +80,10 @@ export function StructuredData() {
         offer("Accent Wraps", "accentWrap", "/vinyl-wraps/"),
         offer("Commercial Vehicle Wraps", "adWrap", "/commercial-wraps/"),
         offer("Vehicle Logos & Lettering", "adLettering", "/commercial-wraps/"),
+        offer("Car Window Tint", "tintWindows", "/window-tint/"),
+        offer("Interior Detailing", "detailInterior", "/detailing/"),
+        offer("Exterior Detailing", "detailExterior", "/detailing/"),
+        offer("Full Car Detailing", "detailFull", "/detailing/"),
       ],
     },
   };
