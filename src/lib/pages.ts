@@ -31,7 +31,7 @@ export const servicePages: ServicePageData[] = [
     nav: "Paint Protection Film",
     title: "Paint Protection Film & Clear Bra in Bensalem, PA | MST Auto Wraps",
     description:
-      "Clear and color paint protection film in Bensalem, PA. Partial paint protection film from $150, full body from $3,000. Call or text 445-226-0808.",
+      "Self-healing, super high gloss paint protection film in Bensalem, PA. Up to 10 years warranty. Partial from $150, full body from $3,000. Call or text 445-226-0808.",
     h1: "Paint Protection Film in Bensalem, PA",
     eyebrow: "Clear bra · Color Paint Protection Film",
     intro: [
@@ -46,6 +46,15 @@ export const servicePages: ServicePageData[] = [
       { key: "ppfColor", title: "Color Paint Protection Film", text: "Change the color of your car and protect the paint at the same time. Gloss, satin or matte." },
     ],
     sections: [
+      {
+        h2: "Why our paint protection film",
+        body: [
+          "Self-healing: light scratches and swirl marks disappear with heat from the sun or warm water.",
+          "Super high gloss: the film looks like fresh, deep clear coat.",
+          "Anti-yellowing warranty: clear film stays clear and does not turn yellow.",
+          "Up to 10 years warranty on the film.",
+        ],
+      },
       {
         h2: "Clear or color paint protection film?",
         body: [
@@ -65,7 +74,7 @@ export const servicePages: ServicePageData[] = [
     faqs: [
       { q: "How much does paint protection film cost?", a: "Partial paint protection film starts at $150, full front at $1,500, full body clear at $3,000 and full color at $3,500. The final price depends on the car and the coverage." },
       { q: "Is paint protection film the same as a clear bra?", a: "Yes. \"Clear bra\" is the older name for clear paint protection film on the front of the car." },
-      { q: "Is there a warranty?", a: "Yes. Every paint protection film install is covered by our workmanship warranty." },
+      { q: "Is there a warranty?", a: "Yes. The film has a warranty of up to 10 years, including an anti-yellowing warranty, and every install is covered by our workmanship warranty." },
     ],
     schemaName: "Paint Protection Film Installation",
   },
